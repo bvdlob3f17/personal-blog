@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c2d12"/>
+      <stop offset="50%" stop-color="#831843"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect x="120" y="110" width="250" height="280" rx="26" fill="#ffffff" fill-opacity="0.12" stroke="#fda4af" stroke-opacity="0.35"/>
+  <rect x="404" y="110" width="276" height="126" rx="26" fill="#ffffff" fill-opacity="0.12" stroke="#fed7aa" stroke-opacity="0.35"/>
+  <rect x="404" y="264" width="276" height="126" rx="26" fill="#ffffff" fill-opacity="0.12" stroke="#c4b5fd" stroke-opacity="0.35"/>
+  <text x="156" y="344" font-family="system-ui, sans-serif" font-size="30" font-weight="700" fill="#fff1f2">MarkLens</text>
+</svg>

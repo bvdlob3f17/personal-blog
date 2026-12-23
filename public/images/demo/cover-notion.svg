@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="72%" cy="28%" r="50%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <rect width="1200" height="720" fill="url(#glow)"/>
+  <rect x="120" y="135" width="280" height="340" rx="28" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.22"/>
+  <rect x="156" y="182" width="110" height="28" rx="14" fill="#ffffff" fill-opacity="0.88"/>
+  <text x="176" y="202" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#111827">NOTION</text>
+  <rect x="156" y="242" width="208" height="14" rx="7" fill="#e2e8f0" fill-opacity="0.6"/>
+  <rect x="156" y="272" width="176" height="14" rx="7" fill="#cbd5e1" fill-opacity="0.42"/>
+  <rect x="156" y="302" width="192" height="14" rx="7" fill="#cbd5e1" fill-opacity="0.32"/>
+  <rect x="156" y="352" width="208" height="84" rx="18" fill="#6366f1" fill-opacity="0.25" stroke="#a5b4fc" stroke-opacity="0.4"/>
+  <path d="M424 305h54m0 0l-14-14m14 14l-14 14" stroke="#a5f3fc" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <rect x="500" y="135" width="240" height="340" rx="28" fill="#06b6d4" fill-opacity="0.14" stroke="#67e8f9" stroke-opacity="0.38"/>
+  <rect x="536" y="182" width="136" height="28" rx="14" fill="#22d3ee" fill-opacity="0.9"/>
+  <text x="556" y="202" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#083344">EDGE PROXY</text>
+  <circle cx="620" cy="312" r="56" fill="#22d3ee" fill-opacity="0.2" stroke="#67e8f9" stroke-opacity="0.6" stroke-width="2"/>
+  <circle cx="620" cy="312" r="24" fill="#a5f3fc" fill-opacity="0.85"/>
+  <text x="540" y="422" font-family="ui-monospace, monospace" font-size="16" fill="#cffafe">s-maxage=86400</text>
+  <path d="M764 305h54m0 0l-14-14m14 14l-14 14" stroke="#c4b5fd" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <rect x="840" y="135" width="240" height="340" rx="28" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.26"/>
+  <rect x="876" y="182" width="128" height="28" rx="14" fill="#f8fafc"/>
+  <text x="898" y="202" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#0f172a">VERCEL</text>
+  <polygon points="960,262 1018,360 902,360" fill="#f8fafc" fill-opacity="0.88"/>
+  <text x="886" y="422" font-family="ui-monospace, monospace" font-size="16" fill="#e2e8f0">ISR · 0ms cold</text>
+  <text x="120" y="566" font-family="system-ui, sans-serif" font-size="40" font-weight="700" fill="#ffffff">Next.js + Notion API Architecture</text>
+  <text x="120" y="608" font-family="system-ui, sans-serif" font-size="20" fill="#cbd5e1" fill-opacity="0.78">Zero Expired Images · Official Data Sources · Free Hosting</text>
+</svg>

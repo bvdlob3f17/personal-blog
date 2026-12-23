@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#052e16"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <radialGradient id="g" cx="32%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <rect width="1200" height="720" fill="url(#g)"/>
+  <path d="M120 440 C260 440, 320 220, 480 240 C640 260, 720 360, 860 190 C940 120, 1020 140, 1080 140" stroke="#34d399" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M120 440 C260 440, 320 220, 480 240 C640 260, 720 360, 860 190 C940 120, 1020 140, 1080 140 L1080 480 L120 480 Z" fill="#10b981" fill-opacity="0.12"/>
+  <circle cx="480" cy="240" r="10" fill="#6ee7b7"/>
+  <circle cx="860" cy="190" r="10" fill="#a7f3d0"/>
+  <rect x="140" y="130" width="230" height="106" rx="24" fill="#ffffff" fill-opacity="0.08" stroke="#6ee7b7" stroke-opacity="0.3"/>
+  <text x="172" y="176" font-family="ui-monospace, monospace" font-size="16" fill="#a7f3d0">TYPE SAFETY</text>
+  <text x="172" y="214" font-family="system-ui, sans-serif" font-size="30" font-weight="700" fill="#ffffff">100%</text>
+  <text x="120" y="566" font-family="system-ui, sans-serif" font-size="40" font-weight="700" fill="#f8fafc">TypeScript Patterns in Production</text>
+  <text x="120" y="608" font-family="system-ui, sans-serif" font-size="20" fill="#cbd5e1" fill-opacity="0.78">Discriminated Unions · Result Types · Zero Runtime Surprises</text>
+</svg>
